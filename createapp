@@ -1,0 +1,9 @@
+import streamlit as st
+
+st.set_page_config(page_title="StudySync AI")
+
+st.title("🎓 StudySync AI")
+
+st.write("Welcome to your AI Student Study & Exam Readiness Predictor!")
+
+st.success("Your application is running successfully!")
